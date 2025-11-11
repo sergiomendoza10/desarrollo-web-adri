@@ -1,0 +1,110 @@
+/*Estilos generales para el diseño*/
+
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+/*scroll para que el desplazamiento sea suave*/
+html {
+scroll-behavior: smooth;
+}
+
+body {
+margin: 0;
+line-height: 1.6;
+color: #333;
+background-color: #f9f9f9;
+}
+
+.container {
+max-width: 1100px;
+margin: 0 auto;
+padding: 0 1rem;
+}
+.logo {
+border-radius: 8px;
+}
+/* HEADER */
+.header {
+background:#d1f3ff;
+border-bottom:1px solid #000000;
+position:sticky;
+top:0;
+z-index:100;
+}
+
+.header-inner {
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:0.75rem 0;
+}
+.Inicio ul {
+list-style:none;
+display:flex;
+gap:1rem;
+margin:0;
+padding:0;
+align-items:center;
+}
+.Inicio {color:blue; text-decoration:none; font-weight:500;}
+.Inicio a:hover {color:#84b4f7;}
+.btn-dona {
+background:#4c60f3;
+color:#fff;
+padding:0.4rem 0.7rem;
+border-radius:8px;
+}
+
+/* Newsletter */
+.newsletter {
+padding:2rem 0;
+background:linear-gradient(90deg, #94a3b8) 0%, blueviolet 100%;
+color:#4c60f3;
+}
+.newsletter-inner {
+display:flex;
+flex-wrap:wrap;
+justify-content:space-between;
+align-items:center;
+gap:1rem;
+}
+.subscribe-form {display:flex; gap:0.5rem;}
+.subscribe-form input {
+padding:0.6rem 0.8rem;
+border-radius:8px;
+border:none;
+outline:none;
+}
+.form-message {margin-top:0.6rem;}
+
+/* Footer */
+.site-footer {
+background:#fff;
+border-top:1px solid #e5e7eb;
+color:#84b4f7;
+margin-top:3rem;
+}
+.footer-inner {
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:1rem;
+padding:2rem 0;
+}
+.footer-bottom {
+text-align:center;
+padding:0.75rem 0;
+color:#94a3b8;
+font-size:0.9rem;
+}
+
+/* Responsive */
+@media(max-width:800px) {
+.hero-text h1 {font-size:2rem;}
+.stats-grid {justify-content:center;}
+.main-nav {display:none; position:absolute; top:64px; right:1rem; background:#fff; padding:.5rem; border-radius:8px; box-shadow:0 6px 18px rgba(0,0,0,0.1);}
+.main-nav ul {flex-direction:column; gap:0;}
+.menu-toggle {display:block;}
+}
